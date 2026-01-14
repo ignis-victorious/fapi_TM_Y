@@ -30,5 +30,11 @@ def get_item(item_id: int) -> dict[str, int | str] | dict[str, str]:
     return {"error": "Item not found"}
 
 
+@app.post(path="/items")
+def create_item(item: dict[str, int | str]) -> dict[str, int | str]:
+    items.append(item)
+    return item
+
+
 # if __name__ == "__main__":
 #     main()
