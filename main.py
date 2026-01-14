@@ -22,7 +22,7 @@ def get_items() -> list[dict[str, int | str]]:
     return items
 
 
-@app.get("/items/{item_id}")
+@app.get(path="/items/{item_id}")
 def get_item(item_id: int) -> dict[str, int | str] | dict[str, str]:
     for item in items:
         if item["id"] == item_id:
